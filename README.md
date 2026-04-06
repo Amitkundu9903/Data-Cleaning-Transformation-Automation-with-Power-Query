@@ -1,0 +1,2 @@
+# Data-Cleaning-Transformation-Automation-with-Power-Query
+In this project, raw and unstructured data from multiple sources was merged and transformed into a clean, structured dataset using Power Query. The process includes data cleaning, handling missing values, and standardizing formats. Automation techniques were implemented to streamline repetitive tasks and improve overall data processing efficiency.
